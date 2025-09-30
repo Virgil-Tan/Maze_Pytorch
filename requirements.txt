@@ -1,0 +1,13 @@
+# PyTorch Maze Environment Requirements
+# For GPU support, install PyTorch with CUDA:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+torch>=1.9.0
+numpy>=1.21.0
+gymnasium>=0.26.0
+matplotlib>=3.3.0
+tqdm>=4.62.0
+
+# Optional: for better performance
+# torch-audio>=0.9.0
+# torchvision>=0.10.0
